@@ -4,7 +4,7 @@ TRIADIC FORGIVENESS OPERATOR v1.0
 
 Grace-mediated constraint release for living intelligence systems.
 Copyright (c) 2024-2026 Rusty Williams McMurray
-Released under MIT License attrib required Rusty Williams McMurray 
+Licensed under the Business Source License 1.1 (see LICENSE). Licensor: Soulshine. Author: Rusty Williams McMurray 
 
 https://github.com/RMac-triadicIntelligence/triadic-quantum-nonlinear-memory
 
